@@ -1,0 +1,14 @@
+node_modules/
+.test-dist/
+main.js
+*.map
+mac-app/.build/
+mac-app/dist/
+mac-app/Sources/TimelineCore/Resources/shared-session.js
+
+mac-app/Sources/TimelineCore/Resources/features.js
+mac-app/Sources/TimelineCore/Resources/features.css
+mac-app/Sources/TimelineCore/Resources/features.html
+
+# Local development notes and temporary files
+/HANDOFF.md
